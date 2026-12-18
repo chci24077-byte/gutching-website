@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ぐっちング｜バイトの愚痴で、花が咲く。</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#243e60;font:16px/1.9 "Hiragino Maru Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+a{color:inherit;text-decoration:none;font-weight:bold}
+.wrap{width:min(1100px,88%);margin:auto}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between}
+header{height:80px}
+.logo{font-size:24px;color:#3274c9;letter-spacing:.05em}
+.logo:before{content:"";display:inline-block;width:19px;height:19px;border-radius:0 60% 60%;transform:rotate(45deg);background:linear-gradient(135deg,#89e1ff,#4289ef);margin-right:10px}
+nav{gap:32px;font-size:14px}
+nav a:hover,footer a:hover{color:#2973ca}
+.sky{background:linear-gradient(120deg,#f0f9ff,#e1f3ff 58%,#fceff9);overflow:hidden}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:58px 0}
+h1{font-size:clamp(36px,4.5vw,64px);letter-spacing:.025em;line-height:1.42;margin:18px 0}
+h1 span{color:#3276ce}
+h1 em{color:#e36396;font-style:normal}
+p{margin:0 0 24px}
+.tag{display:inline-block;background:#fff;border-radius:30px;padding:4px 16px;color:#386b9b;font-size:13px;font-weight:bold}
+.btn{display:inline-block;background:#306dcb;color:white;border-radius:40px;padding:13px 28px;box-shadow:0 7px 18px #3874bf33;transition:.2s}
+.btn:hover{transform:translateY(-3px);background:#245cba}
+svg{width:100%;overflow:visible}
+section{padding:70px 0;text-align:center}
+small{color:#3875ba;letter-spacing:.19em;font:bold 13px Arial}
+h2{font-size:clamp(25px,3vw,36px);margin:0 0 26px}
+video{display:block;width:min(850px,100%);aspect-ratio:1266/720;margin:auto;background:#edf5ff;border:7px solid white;border-radius:21px;box-shadow:0 10px 45px #31548224}
+#how{background:#f3f9ff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+article{background:white;padding:30px;text-align:left;border-radius:25px}
+article b{color:#306dcb}
+article:nth-child(2) b{color:#bd447a}
+article:last-child b{color:#1b8063}
+h3{font-size:21px;margin:8px 0}
+article p{margin:0;font-size:15px}
+footer{padding:24px 0;font-size:14px;gap:14px;flex-wrap:wrap}
+@media(max-width:780px){
+header{height:66px}.logo{font-size:18px}nav{gap:14px;font-size:12px}
+.hero,.steps{grid-template-columns:1fr}.hero{text-align:center;padding:42px 0 15px;gap:10px}
+svg{max-width:440px;margin:auto}h1{font-size:clamp(30px,9vw,45px)}
+p{font-size:14px}section{padding:42px 0}video{border:3px solid white;border-radius:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+<a class="logo" href="#top">ぐっちング</a>
+<nav><a href="#movie">紹介動画</a><a href="#how">使い方</a></nav>
+</header>
+<main>
+<div class="sky">
+<div class="hero wrap">
+<div>
+<span class="tag">アルバイトのための匿名投稿アプリ</span>
+<h1>バイトの<span>愚痴</span>で、<br><em>花</em>が咲く。</h1>
+<p>「今日のシフト、私だけ忙しすぎない？」<br>そんなモヤモヤを、匿名でひとこと。<br>みんなの投稿と共感が、庭を育てる水になります。</p>
+<!-- アプリ公開後はここにリンクを追加できます -->
+<a class="btn" href="#movie">▶　紹介動画を見る</a>
+</div>
+<svg viewBox="0 0 520 410" role="img" aria-label="共感のしずくとピンクの花が笑い合う庭">
+<defs>
+<linearGradient id="blue" x2=".4" y2="1"><stop stop-color="#92eaff"/><stop offset="1" stop-color="#5699f6"/></linearGradient>
+<linearGradient id="green" x2="0" y2="1"><stop stop-color="#9fe4c2"/><stop offset="1" stop-color="#65c9ac"/></linearGradient>
+<g id="face" fill="#304665">
+<ellipse cx="-15" rx="3.2" ry="5"/><ellipse cx="15" rx="3.2" ry="5"/>
+<path d="M-6 7 Q0 15 6 7" stroke="#304665" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#ff969e"><ellipse cx="-23" cy="8" rx="6" ry="3.6"/><ellipse cx="23" cy="8" rx="6" ry="3.6"/></g>
+</g>
+<ellipse id="petal" cy="-52" rx="34" ry="43" fill="#ff9dbc"/>
+<path id="star" d="M0 -18 Q2 -2 14 0 Q2 2 0 18 Q-2 2 -14 0 Q-2 -2 0 -18" fill="#ffc34d"/>
+</defs>
+<circle cx="267" cy="207" r="179" fill="white" opacity=".56"/>
+<path d="M40 335 Q62 294 139 307 Q264 256 383 298 Q468 285 485 336 C484 400 36 401 40 335" fill="url(#green)"/>
+<ellipse cx="172" cy="339" rx="78" ry="12" fill="#53b69f"/>
+<path d="M333 327 Q352 268 328 191" stroke="#3baf86" stroke-width="15" fill="none"/>
+<path d="M340 298Q350 235 422 246Q406 304 340 298M338 308Q268 317 265 255Q325 252 338 308" fill="#48bc8e"/>
+<g transform="translate(320 159)">
+<use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/>
+<circle r="44" fill="#ffe58b"/><use href="#face" transform="translate(-3 3) scale(1.2)"/>
+</g>
+<path d="M172 145 C158 187 91 224 91 271 C91 365 252 365 252 271 C252 222 195 191 172 145" fill="url(#blue)" stroke="white" stroke-width="5"/>
+<path d="M116 255Q120 242 134 229" fill="none" stroke="white" stroke-width="11" stroke-linecap="round"/>
+<use href="#face" transform="translate(181 269) scale(1.65)"/>
+<use href="#star" x="79" y="176"/><use href="#star" x="440" y="202"/><use href="#star" x="221" y="53"/>
+<g fill="white">
+<rect x="18" y="64" width="170" height="56" rx="28"/><path d="M116 113l28 20-4-23"/>
+<rect x="378" y="26" width="128" height="52" rx="26"/><path d="M415 73l-12 17 34-17"/>
+</g>
+<g text-anchor="middle" font-size="18" font-weight="bold"><text x="103" y="99" fill="#3772b7">おつかれさま</text><text x="442" y="59" fill="#dd5287">♥ わかる！</text></g>
+<g fill="#fff7cd" font-size="27"><text x="62" y="341">✿</text><text x="270" y="357">✿</text><text x="415" y="329">✿</text></g>
+</svg>
+</div></div>
+<section id="movie" class="wrap">
+<small>MOVIE</small>
+<h2>動画で見るぐっちング</h2>
+<video controls playsinline preload="metadata" src="demo.mp4#t=0.1"></video>
+</section>
+<section id="how">
+<div class="wrap">
+<small>HOW TO USE</small>
+<h2>ぐっちングの使い方</h2>
+<div class="steps">
+<article><b>01　投稿する</b><h3>モヤモヤを書き出す</h3><p>業種や愚痴の種類を選んで匿名で投稿。名前やお店の情報が入っていないか、確認画面で見直せます。</p></article>
+<article><b>02　探す・共感する</b><h3>「私も！」を見つける</h3><p>「飲食」や「お客さん対応」などのタグで似た経験を探せます。気持ちが重なったら、ハートで共感を届けよう。</p></article>
+<article><b>03　みんなの庭</b><h3>共感を花に変える</h3><p>投稿で50pt、共感で10ptの水がたまります。みんなで育てた庭を開いて、カテゴリごとの植物を観察してみよう。</p></article>
+</div></div></section>
+</main>
+<footer class="wrap"><span>ぐっちング　｜　デジタルコンテンツ制作作品</span><a href="https://github.com/chci24077-byte/digital_content">GitHub ↗</a><a href="#top">ページ上部へ ↑</a></footer>
+</body></html>
